@@ -1,13 +1,19 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0",
+  "versionCode": 2,
+  "versionName": "1.1",
   "url": "https://github.com/lcltaro999-byte/zombie-phone-smash/raw/main/Zombie-Phone-Smash.apk",
   "force": false,
   "notes": [
-    "Bản đầu tiên"
+    "Đồ họa đẹp hơn: zombie ngã gục, chữ POW! khi chí mạng, tiệm sáng đèn",
+    "Đồng đội mới: Khách OCD ném 3 chai xịt thẳng hàng",
+    "Kỹ năng hồi nhanh gấp đôi"
   ],
   "gifts": [
-    { "code": "KHAITRUONG", "gems": 200, "until": "2027-01-31" }
+    {
+      "code": "KHAITRUONG",
+      "gems": 200,
+      "until": "2027-01-31"
+    }
   ],
   "news": null
 }
