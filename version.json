@@ -1,0 +1,13 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0",
+  "url": "https://github.com/lcltaro999-byte/zombie-phone-smash/raw/main/Zombie-Phone-Smash.apk",
+  "force": false,
+  "notes": [
+    "Bản đầu tiên"
+  ],
+  "gifts": [
+    { "code": "KHAITRUONG", "gems": 200, "until": "2027-01-31" }
+  ],
+  "news": null
+}
