@@ -1,14 +1,15 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2",
+  "versionCode": 5,
+  "versionName": "1.3.0",
+  "size": "4,2 MB",
   "url": "https://github.com/lcltaro999-byte/zombie-phone-smash/raw/main/Zombie-Phone-Smash.apk",
   "force": false,
   "notes": [
-    "Giao diện Hub đen-vàng kim ZELDA PHONE, cửa tiệm lên đời 3 cấp & 5 trang phục Chủ tiệm",
-    "Chế độ mới: Thu Cũ Đổi Mới (ép kính nâng 5 sao, đổi 2 Siêu phẩm Thần Thoại) & Tháp Sóng 5G 100 tầng",
-    "4 Zombie đặc biệt mới (Khiên ốp lưng, Shipper phóng xe, Phát sóng nhiễu, Đại gia hoàng kim)",
-    "Sự kiện Drone Tiếp Tế mở Giờ Vàng Flash Sale x2.5 vàng & Combo chạm x50",
-    "Âm thanh vung ném, vỡ kính cường lực chân thực & nhạc nền Synthwave mới"
+    "Tài khoản ZELDA CLOUD: đăng nhập đồng bộ chung với Ngư Long Truyền Kỳ & zeldaphone.store",
+    "Tải & cài đặt bản cập nhật trực tiếp ngay trên popup trong game (hỗ trợ chạy ngầm) & HUD ngang mới không che nhân vật",
+    "Gấp đôi lên 16 Bản đồ chiến trường + Thời tiết động tương tác vũ khí (Mưa giông, Nắng nóng, Trăng máu)",
+    "Thêm 4 Linh thú công nghệ canh tiệm & Bàn độ 3 khe ép xung (Bo mạch Song Phi ném 2 máy cùng lúc)",
+    "2 Phó bản mới (Hộ tống Shipper VIP, Đấu trường Siêu Trùm Rác Điện Tử 35s) & Sổ tay Bách khoa thưởng +15 💎/mục"
   ],
   "gifts": [
     {
@@ -21,11 +22,17 @@
       "gems": 150,
       "chests": 1,
       "until": "2027-06-30"
+    },
+    {
+      "code": "ZELDACLOUD",
+      "gems": 200,
+      "chests": 1,
+      "until": "2027-12-31"
     }
   ],
   "news": {
-    "id": "v12-update",
-    "title": "Đại Cập Nhật 1.2 — Thu Cũ Đổi Mới & Tháp 5G!",
-    "text": "Chào mừng bản 1.2! Nhập mã THUCUDOIMOI để nhận ngay 150 💎 + 1 Rương linh kiện miễn phí nha!"
+    "id": "v13-cloud-update",
+    "title": "Đại Cập Nhật 1.3.0 — ZELDA CLOUD, 16 Bản Đồ & Linh Thú!",
+    "text": "Đã có ZELDA CLOUD đồng bộ tài khoản các game! Nhập mã ZELDACLOUD trong mục Phúc lợi để nhận ngay 200 💎 + 1 Rương linh kiện nhé!"
   }
 }
