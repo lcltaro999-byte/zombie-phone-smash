@@ -1,19 +1,31 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1",
+  "versionCode": 3,
+  "versionName": "1.2",
   "url": "https://github.com/lcltaro999-byte/zombie-phone-smash/raw/main/Zombie-Phone-Smash.apk",
   "force": false,
   "notes": [
-    "Đồ họa đẹp hơn: zombie ngã gục, chữ POW! khi chí mạng, tiệm sáng đèn",
-    "Đồng đội mới: Khách OCD ném 3 chai xịt thẳng hàng",
-    "Kỹ năng hồi nhanh gấp đôi"
+    "Giao diện Hub đen-vàng kim ZELDA PHONE, cửa tiệm lên đời 3 cấp & 5 trang phục Chủ tiệm",
+    "Chế độ mới: Thu Cũ Đổi Mới (ép kính nâng 5 sao, đổi 2 Siêu phẩm Thần Thoại) & Tháp Sóng 5G 100 tầng",
+    "4 Zombie đặc biệt mới (Khiên ốp lưng, Shipper phóng xe, Phát sóng nhiễu, Đại gia hoàng kim)",
+    "Sự kiện Drone Tiếp Tế mở Giờ Vàng Flash Sale x2.5 vàng & Combo chạm x50",
+    "Âm thanh vung ném, vỡ kính cường lực chân thực & nhạc nền Synthwave mới"
   ],
   "gifts": [
     {
       "code": "KHAITRUONG",
       "gems": 200,
       "until": "2027-01-31"
+    },
+    {
+      "code": "THUCUDOIMOI",
+      "gems": 150,
+      "chests": 1,
+      "until": "2027-06-30"
     }
   ],
-  "news": null
+  "news": {
+    "id": "v12-update",
+    "title": "Đại Cập Nhật 1.2 — Thu Cũ Đổi Mới & Tháp 5G!",
+    "text": "Chào mừng bản 1.2! Nhập mã THUCUDOIMOI để nhận ngay 150 💎 + 1 Rương linh kiện miễn phí nha!"
+  }
 }
