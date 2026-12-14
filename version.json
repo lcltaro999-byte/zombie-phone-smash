@@ -1,15 +1,15 @@
 {
-  "versionCode": 6,
-  "versionName": "1.4.0",
-  "size": "5,1 MB",
+  "versionCode": 7,
+  "versionName": "1.5.0",
+  "size": "5,3 MB",
   "url": "https://github.com/lcltaro999-byte/zombie-phone-smash/raw/main/Zombie-Phone-Smash.apk",
   "force": false,
   "notes": [
-    "Màn hình chờ ZELDA PHONE mới & Giảm 50% thời gian hồi toàn bộ Kỹ năng, Tuyệt kỹ Hợp Kích, Linh thú & Thiết bị!",
-    "Bỏ Tái sinh — Thay bằng Mở Chuỗi 6 Chi Nhánh & Lõi Tập Đoàn tự động thu Vàng + Xác máy (không reset tiến trình)",
-    "Đua Top Chủ Tiệm Online (ZELDA TOP) kết nối ZELDA CLOUD & 8 Danh Hiệu phát sáng lơ lửng trên đầu Chủ tiệm",
-    "Vòng Quay May Mắn ZELDA (tặng 3 vé miễn phí mỗi ngày, nổ hũ +150 💎 & Hộp Mù)",
-    "Phó bản mới Đêm Bão Sale Black Friday (45s) săn Hộp Mù Phụ Kiện & 4 Tuyệt Kỹ Hợp Kích tổ đội toàn màn hình!"
+    "Tối ưu 60 FPS siêu mượt (hết sạch lag khi dùng Wifi băng & mở đủ 9 đồng đội + linh thú)!",
+    "Bỏ cụm nút x1/x10/MAX — Thay bằng Ấn Giữ Tự Động Nâng Nhanh (càng giữ lâu nâng càng lẹ)!",
+    "Dàn 4 Zombie Chuỗi Cửa Hàng Điện Thoại & 6 Trùm Hãng Điện Thoại mới (Táo Khuyết Titan, Ngân Hà Gập Ultra, Xào Mì 200W, Óp-Pô Lục Bảo, Cục Gạch 3310, Gaming RGB)!",
+    "Mở rộng 26 Chiến trường (tới Chân Trời Hố Đen Vũ Trụ), thêm Zombie Tinh Anh & Boss Cuồng Nộ kịch tính!",
+    "Phòng Thay Đồ 12 Skin + 5 Cấp Kiến Trúc Tiệm xem thử trực tiếp & làm mới toàn diện giao diện Rương, Phó bản, Bản đồ, Bục Đua Top!"
   ],
   "gifts": [
     {
@@ -34,11 +34,17 @@
       "gems": 200,
       "chests": 1,
       "until": "2027-12-31"
+    },
+    {
+      "code": "TRUMHANG",
+      "gems": 250,
+      "chests": 1,
+      "until": "2027-12-31"
     }
   ],
   "news": {
-    "id": "v14-corp-update",
-    "title": "Đại Cập Nhật 1.4.0 — Chuỗi Chi Nhánh, Đua Top & Bão Sale!",
-    "text": "Đã mở Chuỗi 6 Chi Nhánh (bỏ Tái sinh không reset), Vòng Quay May Mắn, Đêm Bão Sale & giảm 50% hồi chiêu! Nhập mã BAOSALE trong mục Phúc lợi để nhận ngay 200 💎 + 1 Rương linh kiện nhé!"
+    "id": "v15-boss-brand-update",
+    "title": "Đại Cập Nhật 1.5.0 — Trùm Hãng Máy, 26 Khu & Ấn Giữ Nâng Nhanh!",
+    "text": "Ra mắt 4 Zombie chuỗi cửa hàng đối thủ, 6 Trùm Hãng Điện Thoại, 26 Chiến trường, Phòng Thay Đồ 12 Skin và Ấn giữ tự động nâng nhanh mượt 60 FPS! Nhập mã TRUMHANG trong mục Phúc lợi để nhận ngay 250 💎 + 1 Rương Hoàng Kim nhé!"
   }
 }
