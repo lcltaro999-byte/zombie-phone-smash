@@ -1,15 +1,15 @@
 {
-  "versionCode": 5,
-  "versionName": "1.3.0",
-  "size": "4,2 MB",
+  "versionCode": 6,
+  "versionName": "1.4.0",
+  "size": "5,1 MB",
   "url": "https://github.com/lcltaro999-byte/zombie-phone-smash/raw/main/Zombie-Phone-Smash.apk",
   "force": false,
   "notes": [
-    "Tài khoản ZELDA CLOUD: đăng nhập đồng bộ chung với Ngư Long Truyền Kỳ & zeldaphone.store",
-    "Tải & cài đặt bản cập nhật trực tiếp ngay trên popup trong game (hỗ trợ chạy ngầm) & HUD ngang mới không che nhân vật",
-    "Gấp đôi lên 16 Bản đồ chiến trường + Thời tiết động tương tác vũ khí (Mưa giông, Nắng nóng, Trăng máu)",
-    "Thêm 4 Linh thú công nghệ canh tiệm & Bàn độ 3 khe ép xung (Bo mạch Song Phi ném 2 máy cùng lúc)",
-    "2 Phó bản mới (Hộ tống Shipper VIP, Đấu trường Siêu Trùm Rác Điện Tử 35s) & Sổ tay Bách khoa thưởng +15 💎/mục"
+    "Màn hình chờ ZELDA PHONE mới & Giảm 50% thời gian hồi toàn bộ Kỹ năng, Tuyệt kỹ Hợp Kích, Linh thú & Thiết bị!",
+    "Bỏ Tái sinh — Thay bằng Mở Chuỗi 6 Chi Nhánh & Lõi Tập Đoàn tự động thu Vàng + Xác máy (không reset tiến trình)",
+    "Đua Top Chủ Tiệm Online (ZELDA TOP) kết nối ZELDA CLOUD & 8 Danh Hiệu phát sáng lơ lửng trên đầu Chủ tiệm",
+    "Vòng Quay May Mắn ZELDA (tặng 3 vé miễn phí mỗi ngày, nổ hũ +150 💎 & Hộp Mù)",
+    "Phó bản mới Đêm Bão Sale Black Friday (45s) săn Hộp Mù Phụ Kiện & 4 Tuyệt Kỹ Hợp Kích tổ đội toàn màn hình!"
   ],
   "gifts": [
     {
@@ -28,11 +28,17 @@
       "gems": 200,
       "chests": 1,
       "until": "2027-12-31"
+    },
+    {
+      "code": "BAOSALE",
+      "gems": 200,
+      "chests": 1,
+      "until": "2027-12-31"
     }
   ],
   "news": {
-    "id": "v13-cloud-update",
-    "title": "Đại Cập Nhật 1.3.0 — ZELDA CLOUD, 16 Bản Đồ & Linh Thú!",
-    "text": "Đã có ZELDA CLOUD đồng bộ tài khoản các game! Nhập mã ZELDACLOUD trong mục Phúc lợi để nhận ngay 200 💎 + 1 Rương linh kiện nhé!"
+    "id": "v14-corp-update",
+    "title": "Đại Cập Nhật 1.4.0 — Chuỗi Chi Nhánh, Đua Top & Bão Sale!",
+    "text": "Đã mở Chuỗi 6 Chi Nhánh (bỏ Tái sinh không reset), Vòng Quay May Mắn, Đêm Bão Sale & giảm 50% hồi chiêu! Nhập mã BAOSALE trong mục Phúc lợi để nhận ngay 200 💎 + 1 Rương linh kiện nhé!"
   }
 }
