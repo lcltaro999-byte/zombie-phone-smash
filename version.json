@@ -1,15 +1,14 @@
 {
-  "versionCode": 7,
-  "versionName": "1.5.0",
-  "size": "5,3 MB",
+  "versionCode": 8,
+  "versionName": "1.6.0",
+  "size": "5,4 MB",
   "url": "https://github.com/lcltaro999-byte/zombie-phone-smash/raw/main/Zombie-Phone-Smash.apk",
   "force": false,
   "notes": [
-    "Tối ưu 60 FPS siêu mượt (hết sạch lag khi dùng Wifi băng & mở đủ 9 đồng đội + linh thú)!",
-    "Bỏ cụm nút x1/x10/MAX — Thay bằng Ấn Giữ Tự Động Nâng Nhanh (càng giữ lâu nâng càng lẹ)!",
-    "Dàn 4 Zombie Chuỗi Cửa Hàng Điện Thoại & 6 Trùm Hãng Điện Thoại mới (Táo Khuyết Titan, Ngân Hà Gập Ultra, Xào Mì 200W, Óp-Pô Lục Bảo, Cục Gạch 3310, Gaming RGB)!",
-    "Mở rộng 26 Chiến trường (tới Chân Trời Hố Đen Vũ Trụ), thêm Zombie Tinh Anh & Boss Cuồng Nộ kịch tính!",
-    "Phòng Thay Đồ 12 Skin + 5 Cấp Kiến Trúc Tiệm xem thử trực tiếp & làm mới toàn diện giao diện Rương, Phó bản, Bản đồ, Bục Đua Top!"
+    "Thêm 5 Zombie khách làng công nghệ mới: Vỡ Màn Ép Kính, Săn Không Đồng, Pin Phồng Bốc Khói, Tóp-Tóp Chốt Đơn & Trộm Cáp Sạc!",
+    "Nâng cấp hiệu ứng di chuyển đàn hồi & đạo cụ sống động cho cả 9 Zombie mới (sóng loa đỏ, tim livestream, pin bốc khói xẹt điện, cáp sạc tóe lửa...)",
+    "Thêm hiệu ứng dậm chân chấn động mặt đất, tàn ảnh lướt và hào quang di chuyển riêng cho 6 Trùm Hãng Điện Thoại!",
+    "Làm mới Phòng Trưng Bày Danh Hiệu: Sân khấu nóc tiệm động 60 FPS xem thử trực tiếp + lưới 8 huy chương 2 cột trực quan!"
   ],
   "gifts": [
     {
@@ -40,11 +39,17 @@
       "gems": 250,
       "chests": 1,
       "until": "2027-12-31"
+    },
+    {
+      "code": "EPKINH50K",
+      "gems": 250,
+      "chests": 1,
+      "until": "2027-12-31"
     }
   ],
   "news": {
-    "id": "v15-boss-brand-update",
-    "title": "Đại Cập Nhật 1.5.0 — Trùm Hãng Máy, 26 Khu & Ấn Giữ Nâng Nhanh!",
-    "text": "Ra mắt 4 Zombie chuỗi cửa hàng đối thủ, 6 Trùm Hãng Điện Thoại, 26 Chiến trường, Phòng Thay Đồ 12 Skin và Ấn giữ tự động nâng nhanh mượt 60 FPS! Nhập mã TRUMHANG trong mục Phúc lợi để nhận ngay 250 💎 + 1 Rương Hoàng Kim nhé!"
+    "id": "v16-zombie-move-vfx",
+    "title": "Bản Cập Nhật 1.6.0 — 9 Zombie Mới Sống Động & Phòng Danh Hiệu!",
+    "text": "Ra mắt thêm 5 loại Zombie khách làng công nghệ mới cùng hiệu ứng bước chạy & đạo cụ cực nhộn cho toàn bộ dàn Zombie & Trùm hãng máy! Nhập mã EPKINH50K trong mục Phúc lợi để nhận ngay 250 💎 + 1 Rương Hoàng Kim nhé!"
   }
 }
