@@ -1,14 +1,14 @@
 {
-  "versionCode": 8,
-  "versionName": "1.6.0",
+  "versionCode": 9,
+  "versionName": "1.7.0",
   "size": "5,4 MB",
   "url": "https://github.com/lcltaro999-byte/zombie-phone-smash/raw/main/Zombie-Phone-Smash.apk",
   "force": false,
   "notes": [
-    "Thêm 5 Zombie khách làng công nghệ mới: Vỡ Màn Ép Kính, Săn Không Đồng, Pin Phồng Bốc Khói, Tóp-Tóp Chốt Đơn & Trộm Cáp Sạc!",
-    "Nâng cấp hiệu ứng di chuyển đàn hồi & đạo cụ sống động cho cả 9 Zombie mới (sóng loa đỏ, tim livestream, pin bốc khói xẹt điện, cáp sạc tóe lửa...)",
-    "Thêm hiệu ứng dậm chân chấn động mặt đất, tàn ảnh lướt và hào quang di chuyển riêng cho 6 Trùm Hãng Điện Thoại!",
-    "Làm mới Phòng Trưng Bày Danh Hiệu: Sân khấu nóc tiệm động 60 FPS xem thử trực tiếp + lưới 8 huy chương 2 cột trực quan!"
+    "⚡ Đột Phá Bậc Công Nghệ: Dùng Vàng + Xác máy cũ mỗi 25 cấp để nhân đôi x2 sức mạnh Sát thương ném & Thiết bị!",
+    "🎯 Chuỗi Mục Tiêu Chủ Tiệm bất tận ngay dưới dàn kỹ năng — dẫn đường 1 chạm & nhận thưởng 💎, Xác máy, Vé quay, Hộp Mù!",
+    "🔥 Nhiệt Độ Thị Trường & Cân bằng kinh tế chống lạm phát: Bật Tự tiến ở khu cao nhất hưởng Tiên phong +25%💰 & Xác máy, Két sắt Chi nhánh tích 4 giờ!",
+    "📢 Chiến Dịch Đốt Vàng (Chi Nhánh): Quảng Cáo VIP gọi Zombie Đại Gia săn 💎, Thu mua lô Xác máy & Bơm Điện Cao Thế 45s phá ải Boss!"
   ],
   "gifts": [
     {
@@ -45,11 +45,17 @@
       "gems": 250,
       "chests": 1,
       "until": "2027-12-31"
+    },
+    {
+      "code": "DOTPHA17",
+      "gems": 250,
+      "chests": 1,
+      "until": "2027-12-31"
     }
   ],
   "news": {
-    "id": "v16-zombie-move-vfx",
-    "title": "Bản Cập Nhật 1.6.0 — 9 Zombie Mới Sống Động & Phòng Danh Hiệu!",
-    "text": "Ra mắt thêm 5 loại Zombie khách làng công nghệ mới cùng hiệu ứng bước chạy & đạo cụ cực nhộn cho toàn bộ dàn Zombie & Trùm hãng máy! Nhập mã EPKINH50K trong mục Phúc lợi để nhận ngay 250 💎 + 1 Rương Hoàng Kim nhé!"
+    "id": "v17-balance-breakthrough",
+    "title": "Bản Cập Nhật 1.7.0 — Đột Phá Bậc x2 & Chiến Dịch Đốt Vàng!",
+    "text": "Cân bằng toàn diện kinh tế chống lạm phát Vàng, ra mắt Đột Phá Bậc x2 mỗi 25 cấp, Chuỗi Mục Tiêu Chủ Tiệm bất tận, Tiên Phong +25%💰 và Chiến Dịch Đốt Vàng gọi Zombie Đại Gia! Nhập mã DOTPHA17 trong mục Phúc lợi để nhận ngay 250 💎 + 1 Rương Hoàng Kim nhé!"
   }
 }
